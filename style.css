@@ -1,13 +1,14 @@
 :root {
   color-scheme: light;
-  --ink: #20282d;
-  --muted: #505e62;
+  --ink: #3d4144;
+  --muted: #5f666e;
   --accent: #17675b;
   --line: #dce4e2;
   --paper: #fff;
+  --font-sans: -apple-system, BlinkMacSystemFont, "Roboto", "Segoe UI", "Helvetica Neue", "Lucida Grande", Arial, "Microsoft YaHei", sans-serif;
 }
 * { box-sizing: border-box; }
-body { margin: 0; color: var(--ink); background: var(--paper); font: 1rem/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", sans-serif; }
+body { margin: 0; color: var(--ink); background: var(--paper); font: 1rem/1.5 var(--font-sans); }
 a { color: var(--accent); text-underline-offset: .2em; }
 a:hover { text-decoration-thickness: .15em; }
 a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
@@ -16,18 +17,21 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
 nav { display: flex; align-items: center; justify-content: space-between; gap: 1.3rem; padding-block: 1rem; }
 nav a { color: var(--ink); text-decoration: none; }
 nav a:hover { text-decoration: underline; }
-.site-name { font-weight: 700; }
-.site-name span { margin-left: .25rem; color: var(--muted); font-weight: 500; }
+.site-name { color: #3f464d; font-size: 1.5rem; font-weight: 600; line-height: 1.4; }
+.site-name span { margin-inline-start: .4em; color: #747b82; font-weight: 500; }
 .nav-links { display: flex; gap: 1.5rem; }
+.nav-links a { color: #606970; font-size: .9375rem; font-weight: 500; line-height: 1.4; }
 .layout { display: grid; grid-template-columns: 13rem minmax(0, 1fr); gap: clamp(2rem, 6vw, 5rem); padding-block: 3.8rem 4.5rem; }
 .profile { align-self: start; border-top: 2px solid var(--accent); padding-top: 1rem; }
-h1, h2 { font-family: inherit; }
-h1 { margin: 0 0 .8rem; font-size: 1.75rem; line-height: 1.2; }
-h1 span { display: block; margin-top: .4rem; font-family: system-ui, "Microsoft YaHei", sans-serif; color: var(--muted); font-size: 1rem; font-weight: 500; }
-.profile p { color: var(--muted); }
+.profile h1 { margin: 0 0 .8rem; font-size: 1.375rem; font-weight: 700; line-height: 1.2; }
+.profile h1 span { display: block; margin-top: .35rem; color: #747b82; font-size: 1rem; font-weight: 500; }
+.profile p, .profile li { font-size: 1rem; line-height: 1.55; }
+.profile a { color: inherit; }
+.intro p { font-size: 1.125rem; line-height: 1.8; }
+.intro p + p { margin-top: 1.45rem; }
 .profile ul { list-style: none; padding: .7rem 0 0; margin: 1rem 0 0; border-top: 1px solid var(--line); }
 .profile li + li { margin-top: .35rem; }
-h2 { margin: 0 0 1rem; font-size: 1.8rem; line-height: 1.25; font-weight: 700; }
+h2 { margin: 0 0 1rem; font-size: 2rem; line-height: 1.25; font-weight: 700; }
 p { margin: 0; }
 p + p { margin-top: .8rem; }
 section { scroll-margin-top: 1rem; }
@@ -57,10 +61,12 @@ body:has(.figure-viewer[open]) { overflow: hidden; }
 .figure-stage button:focus-visible { outline-color: white; }
 .figure-close { position: absolute; top: 0; right: 0; }
 h3, h4 { margin: 0; font-size: 1rem; line-height: 1.45; }
-.work h3 { font-size: 1.08rem; }
-.meta { color: var(--muted); font-size: .9rem; }
+.work h3 { font-size: 1.125rem; font-weight: 700; line-height: 1.4; }
+.work p, .entry p { font-size: .875rem; line-height: 1.55; }
+.meta { color: var(--muted); font-size: .875rem; line-height: 1.5; }
 .work p + p { margin-top: .25rem; }
-.subhead { margin: 1.3rem 0 .2rem; color: var(--accent); }
+.subhead { margin: 1.5rem 0 .35rem; font-size: 1.25rem; font-weight: 700; line-height: 1.3; }
+.entry h4 { font-size: 1rem; font-weight: 700; }
 .entry { display: flex; justify-content: space-between; gap: .5rem 1.25rem; padding-block: .55rem; }
 .entry p + p { margin-top: .2rem; }
 .date { flex-shrink: 0; }
@@ -71,6 +77,9 @@ footer { border-top: 1px solid var(--line); color: var(--muted); font-size: .9re
   .container { width: calc(100% - 2rem); }
   nav { flex-wrap: wrap; gap: .55rem 1rem; }
   .nav-links { gap: 1rem; }
+  .site-name { font-size: 1.25rem; }
+  h2 { font-size: 1.75rem; }
+  .intro p { font-size: 1rem; }
   .layout { grid-template-columns: 1fr; padding-block: 1.8rem 2.75rem; gap: 1.8rem; }
   .profile ul { display: flex; flex-wrap: wrap; gap: .55rem 1.25rem; }
   .profile li + li { margin: 0; }
