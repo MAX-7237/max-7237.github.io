@@ -12,32 +12,33 @@ body { margin: 0; color: var(--ink); background: var(--paper); font: 1rem/1.5 va
 a { color: var(--accent); text-underline-offset: .2em; }
 a:hover { text-decoration-thickness: .15em; }
 a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
-.container { width: min(100% - 3rem, 68rem); margin-inline: auto; }
-.masthead { border-top: 3px solid var(--accent); border-bottom: 1px solid var(--line); }
-nav { display: flex; align-items: center; justify-content: space-between; gap: 1.3rem; padding-block: 1rem; }
+.container { width: min(100% - 4rem, 77.5rem); margin-inline: auto; }
+.masthead { border-bottom: 1px solid #eceeef; }
+nav { display: flex; align-items: center; justify-content: space-between; gap: 1.3rem; min-height: 3.625rem; padding-block: .55rem; }
 nav a { color: var(--ink); text-decoration: none; }
 nav a:hover { text-decoration: underline; }
 .site-name { color: #3f464d; font-size: 1.5rem; font-weight: 600; line-height: 1.4; }
 .site-name span { margin-inline-start: .4em; color: #747b82; font-weight: 500; }
 .nav-links { display: flex; gap: 1.5rem; }
 .nav-links a { color: #606970; font-size: .9375rem; font-weight: 500; line-height: 1.4; }
-.layout { display: grid; grid-template-columns: 13rem minmax(0, 1fr); gap: clamp(2rem, 6vw, 5rem); padding-block: 3.8rem 4.5rem; }
-.profile { align-self: start; border-top: 2px solid var(--accent); padding-top: 1rem; }
+.layout { display: grid; grid-template-columns: minmax(11rem, 15rem) minmax(0, 56rem); gap: clamp(2rem, 5.5vw, 5rem); padding-block: 2.5rem 5rem; }
+.profile { align-self: start; padding-top: .35rem; }
 .profile h1 { margin: 0 0 .8rem; font-size: 1.375rem; font-weight: 700; line-height: 1.2; }
 .profile h1 span { display: block; margin-top: .35rem; color: #747b82; font-size: 1rem; font-weight: 500; }
 .profile p, .profile li { font-size: 1rem; line-height: 1.55; }
 .profile a { color: inherit; }
 .intro p { font-size: 1.125rem; line-height: 1.8; }
 .intro p + p { margin-top: 1.45rem; }
-.profile ul { list-style: none; padding: .7rem 0 0; margin: 1rem 0 0; border-top: 1px solid var(--line); }
-.profile li + li { margin-top: .35rem; }
-h2 { margin: 0 0 1rem; font-size: 2rem; line-height: 1.25; font-weight: 700; }
+.profile ul { list-style: none; padding: 0; margin: 1.3rem 0 0; }
+.profile li + li { margin-top: .65rem; }
+h2 { margin: 0 0 1rem; padding-bottom: .75rem; border-bottom: 1px solid #eceeef; font-size: clamp(1.75rem, 2.4vw, 2rem); line-height: 1.25; font-weight: 700; }
 p { margin: 0; }
 p + p { margin-top: .8rem; }
 section { scroll-margin-top: 1rem; }
-section + section { border-top: 1px solid var(--line); margin-top: 2.4rem; padding-top: 2rem; }
-.work { border-left: 2px solid var(--line); padding-left: 1rem; margin: 1.25rem 0; }
-.work-with-figure { display: grid; grid-template-columns: minmax(0, 12rem) minmax(0, 1fr); align-items: center; gap: .75rem 1.25rem; }
+section + section { margin-top: clamp(2.75rem, 5vw, 4.25rem); }
+.work { margin: 1.4rem 0 0; }
+.work + .work { margin-top: 2rem; }
+.work-with-figure { display: grid; grid-template-columns: minmax(0, 25%) minmax(0, 1fr); align-items: center; gap: .875rem 2rem; }
 .work-figure { display: block; border: 1px solid var(--line); background: #fff; }
 .work-figure img { display: block; width: 100%; height: auto; }
 .work-figure { cursor: zoom-in; }
@@ -73,14 +74,14 @@ h3, h4 { margin: 0; font-size: 1rem; line-height: 1.45; }
 footer { border-top: 1px solid var(--line); color: var(--muted); font-size: .9rem; padding-block: 1.2rem; }
 .skip { position: absolute; transform: translateY(-150%); background: white; padding: .5rem; }
 .skip:focus { transform: translateY(0); z-index: 1; }
-@media (max-width: 680px) {
+@media (max-width: 800px) {
   .container { width: calc(100% - 2rem); }
   nav { flex-wrap: wrap; gap: .55rem 1rem; }
   .nav-links { gap: 1rem; }
   .site-name { font-size: 1.25rem; }
   h2 { font-size: 1.75rem; }
   .intro p { font-size: 1rem; }
-  .layout { grid-template-columns: 1fr; padding-block: 1.8rem 2.75rem; gap: 1.8rem; }
+  .layout { grid-template-columns: 1fr; padding-block: 1.8rem 2.75rem; gap: 2.25rem; }
   .profile ul { display: flex; flex-wrap: wrap; gap: .55rem 1.25rem; }
   .profile li + li { margin: 0; }
   .entry { flex-wrap: wrap; }
