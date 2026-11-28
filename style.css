@@ -33,6 +33,9 @@ p + p { margin-top: .8rem; }
 section { scroll-margin-top: 1rem; }
 section + section { border-top: 1px solid var(--line); margin-top: 2.4rem; padding-top: 2rem; }
 .work { border-left: 2px solid var(--line); padding-left: 1rem; margin: 1.25rem 0; }
+.work-with-figure { display: grid; grid-template-columns: minmax(0, 12rem) minmax(0, 1fr); align-items: center; gap: .75rem 1.25rem; }
+.work-figure { display: block; border: 1px solid var(--line); background: #fff; }
+.work-figure img { display: block; width: 100%; height: auto; }
 h3, h4 { margin: 0; font-size: 1rem; line-height: 1.45; }
 .work h3 { font-size: 1.08rem; }
 .meta { color: var(--muted); font-size: .9rem; }
@@ -52,6 +55,8 @@ footer { border-top: 1px solid var(--line); color: var(--muted); font-size: .9re
   .profile ul { display: flex; flex-wrap: wrap; gap: .55rem 1.25rem; }
   .profile li + li { margin: 0; }
   .entry { flex-wrap: wrap; }
+  .work-with-figure { grid-template-columns: 1fr; }
+  .work-figure { max-width: 17rem; }
 }
 @media print {
   .masthead, .profile ul, footer, .skip { display: none; }
