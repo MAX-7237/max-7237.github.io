@@ -70,6 +70,9 @@ h3, h4 { margin: 0; font-size: 1rem; line-height: 1.45; }
 .entry h4 { font-size: 1rem; font-weight: 700; }
 .entry { display: flex; justify-content: space-between; gap: .5rem 1.25rem; padding-block: .55rem; }
 .entry p + p { margin-top: .2rem; }
+.entry .education-results { margin-top: .8rem; color: var(--muted); }
+.education-rank { color: #bd292e; font-weight: 600; }
+.education-award { color: #996000; font-weight: 600; }
 .date { flex-shrink: 0; }
 footer { border-top: 1px solid var(--line); color: var(--muted); font-size: .9rem; padding-block: 1.2rem; }
 .skip { position: absolute; transform: translateY(-150%); background: white; padding: .5rem; }
