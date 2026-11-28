@@ -1,0 +1,61 @@
+:root {
+  color-scheme: light;
+  --ink: #20282d;
+  --muted: #505e62;
+  --accent: #17675b;
+  --line: #dce4e2;
+  --paper: #fff;
+}
+* { box-sizing: border-box; }
+body { margin: 0; color: var(--ink); background: var(--paper); font: 1rem/1.65 system-ui, "Microsoft YaHei", sans-serif; }
+a { color: var(--accent); text-underline-offset: .2em; }
+a:hover { text-decoration-thickness: .15em; }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+.container { width: min(100% - 3rem, 68rem); margin-inline: auto; }
+.masthead { border-top: 3px solid var(--accent); border-bottom: 1px solid var(--line); }
+nav { display: flex; align-items: center; justify-content: space-between; gap: 1.3rem; padding-block: 1rem; }
+nav a { color: var(--ink); text-decoration: none; }
+nav a:hover { text-decoration: underline; }
+.site-name { font-weight: 700; }
+.site-name span { margin-left: .25rem; color: var(--muted); font-weight: 500; }
+.nav-links { display: flex; gap: 1.5rem; }
+.layout { display: grid; grid-template-columns: 13rem minmax(0, 1fr); gap: clamp(2rem, 6vw, 5rem); padding-block: 3.8rem 4.5rem; }
+.profile { align-self: start; border-top: 2px solid var(--accent); padding-top: 1rem; }
+h1, h2 { font-family: Georgia, "Noto Serif CJK SC", serif; }
+h1 { margin: 0 0 .8rem; font-size: 1.75rem; line-height: 1.2; }
+h1 span { display: block; margin-top: .4rem; font-family: system-ui, "Microsoft YaHei", sans-serif; color: var(--muted); font-size: 1rem; font-weight: 500; }
+.profile p { color: var(--muted); }
+.profile ul { list-style: none; padding: .7rem 0 0; margin: 1rem 0 0; border-top: 1px solid var(--line); }
+.profile li + li { margin-top: .35rem; }
+h2 { margin: 0 0 1rem; font-size: 1.8rem; line-height: 1.25; font-weight: 600; }
+p { margin: 0; }
+p + p { margin-top: .8rem; }
+section { scroll-margin-top: 1rem; }
+section + section { border-top: 1px solid var(--line); margin-top: 2.4rem; padding-top: 2rem; }
+.work { border-left: 2px solid var(--line); padding-left: 1rem; margin: 1.25rem 0; }
+h3, h4 { margin: 0; font-size: 1rem; line-height: 1.45; }
+.work h3 { font-size: 1.08rem; }
+.meta { color: var(--muted); font-size: .9rem; }
+.work p + p { margin-top: .25rem; }
+.subhead { margin: 1.3rem 0 .2rem; color: var(--accent); }
+.entry { display: flex; justify-content: space-between; gap: .5rem 1.25rem; padding-block: .55rem; }
+.entry p + p { margin-top: .2rem; }
+.date { flex-shrink: 0; }
+footer { border-top: 1px solid var(--line); color: var(--muted); font-size: .9rem; padding-block: 1.2rem; }
+.skip { position: absolute; transform: translateY(-150%); background: white; padding: .5rem; }
+.skip:focus { transform: translateY(0); z-index: 1; }
+@media (max-width: 680px) {
+  .container { width: calc(100% - 2rem); }
+  nav { flex-wrap: wrap; gap: .55rem 1rem; }
+  .nav-links { gap: 1rem; }
+  .layout { grid-template-columns: 1fr; padding-block: 1.8rem 2.75rem; gap: 1.8rem; }
+  .profile ul { display: flex; flex-wrap: wrap; gap: .55rem 1.25rem; }
+  .profile li + li { margin: 0; }
+  .entry { flex-wrap: wrap; }
+}
+@media print {
+  .masthead, .profile ul, footer, .skip { display: none; }
+  .layout { display: block; padding: 0; }
+  .profile { margin-bottom: 1rem; }
+  .work, .entry { break-inside: avoid; }
+}
