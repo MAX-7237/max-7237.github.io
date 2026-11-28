@@ -7,7 +7,7 @@
   --paper: #fff;
 }
 * { box-sizing: border-box; }
-body { margin: 0; color: var(--ink); background: var(--paper); font: 1rem/1.65 system-ui, "Microsoft YaHei", sans-serif; }
+body { margin: 0; color: var(--ink); background: var(--paper); font: 1rem/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", sans-serif; }
 a { color: var(--accent); text-underline-offset: .2em; }
 a:hover { text-decoration-thickness: .15em; }
 a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
@@ -21,13 +21,13 @@ nav a:hover { text-decoration: underline; }
 .nav-links { display: flex; gap: 1.5rem; }
 .layout { display: grid; grid-template-columns: 13rem minmax(0, 1fr); gap: clamp(2rem, 6vw, 5rem); padding-block: 3.8rem 4.5rem; }
 .profile { align-self: start; border-top: 2px solid var(--accent); padding-top: 1rem; }
-h1, h2 { font-family: Georgia, "Noto Serif CJK SC", serif; }
+h1, h2 { font-family: inherit; }
 h1 { margin: 0 0 .8rem; font-size: 1.75rem; line-height: 1.2; }
 h1 span { display: block; margin-top: .4rem; font-family: system-ui, "Microsoft YaHei", sans-serif; color: var(--muted); font-size: 1rem; font-weight: 500; }
 .profile p { color: var(--muted); }
 .profile ul { list-style: none; padding: .7rem 0 0; margin: 1rem 0 0; border-top: 1px solid var(--line); }
 .profile li + li { margin-top: .35rem; }
-h2 { margin: 0 0 1rem; font-size: 1.8rem; line-height: 1.25; font-weight: 600; }
+h2 { margin: 0 0 1rem; font-size: 1.8rem; line-height: 1.25; font-weight: 700; }
 p { margin: 0; }
 p + p { margin-top: .8rem; }
 section { scroll-margin-top: 1rem; }
@@ -36,6 +36,26 @@ section + section { border-top: 1px solid var(--line); margin-top: 2.4rem; paddi
 .work-with-figure { display: grid; grid-template-columns: minmax(0, 12rem) minmax(0, 1fr); align-items: center; gap: .75rem 1.25rem; }
 .work-figure { display: block; border: 1px solid var(--line); background: #fff; }
 .work-figure img { display: block; width: 100%; height: auto; }
+.work-figure { cursor: zoom-in; }
+body:has(.figure-viewer[open]) { overflow: hidden; }
+.figure-viewer {
+  width: min(95vw, 100rem);
+  max-width: none;
+  max-height: none;
+  overflow: visible;
+  border: 0;
+  padding: 0;
+  color: white;
+  background: transparent;
+}
+.figure-viewer::backdrop { background: rgb(12 20 24 / 88%); }
+.figure-stage { position: relative; display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: .5rem; padding-top: 2.7rem; }
+.figure-stage figure { margin: 0; text-align: center; pointer-events: none; }
+.figure-stage img { display: block; width: auto; max-width: 100%; max-height: 75dvh; margin: auto; background: #fff; pointer-events: auto; }
+.figure-stage figcaption { margin-top: .65rem; font-size: .9rem; }
+.figure-stage button { width: 2.75rem; height: 2.75rem; border: 1px solid #a8b1b7; border-radius: 50%; background: #20282d; color: white; font: 1.75rem/1 system-ui; cursor: pointer; }
+.figure-stage button:focus-visible { outline-color: white; }
+.figure-close { position: absolute; top: 0; right: 0; }
 h3, h4 { margin: 0; font-size: 1rem; line-height: 1.45; }
 .work h3 { font-size: 1.08rem; }
 .meta { color: var(--muted); font-size: .9rem; }

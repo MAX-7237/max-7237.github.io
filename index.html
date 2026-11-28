@@ -33,20 +33,30 @@
       </section>
       <section id="research">
         <h2>Publications</h2>
-        <article class="work">
-          <h3>Scale2Act</h3>
-          <p class="meta">Ongoing research · Robot learning</p>
-          <p>Studies how data composition, action representations, and video–action interaction affect world–action model pretraining and transfer to robot manipulation.</p>
+        <article class="work work-with-figure">
+          <a class="work-figure" href="assets/scale2act-figure-1.webp" aria-label="View Scale2Act figure">
+            <img src="assets/scale2act-figure-1.webp" width="2000" height="857" loading="lazy" alt="Scale2Act study, infrastructure, and world-action learning">
+          </a>
+          <div>
+            <h3>Scale2Act</h3>
+            <p class="meta">Ongoing research · Robot learning</p>
+            <p>Studies how data composition, action representations, and video–action interaction affect world–action model pretraining and transfer to robot manipulation.</p>
+          </div>
         </article>
         <article class="work">
           <h3>Do Robotic World Models Really Follow Actions?</h3>
           <p class="meta">Submitted manuscript · Second author</p>
           <p>WorldEcho measures whether generated videos follow commanded end-effector trajectories. WorldSync improves action-conditioned generation through action-distribution expansion and alignment supervision.</p>
         </article>
-        <article class="work">
-          <h3>MiCo: Mutual Information Coverage Optimization</h3>
-          <p class="meta">Submitted manuscript · First author</p>
-          <p>Uses mutual-information coverage to select visual tokens that preserve broad visual context and information relevant to the task.</p>
+        <article class="work work-with-figure">
+          <a class="work-figure" href="assets/mico-figure-2.webp" aria-label="View MiCo figure">
+            <img src="assets/mico-figure-2.webp" width="1945" height="760" loading="lazy" alt="MiCo two-stage visual token pruning framework">
+          </a>
+          <div>
+            <h3>MiCo: Mutual Information Coverage Optimization</h3>
+            <p class="meta">Submitted manuscript · First author</p>
+            <p>Uses mutual-information coverage to select visual tokens that preserve broad visual context and information relevant to the task.</p>
+          </div>
         </article>
         <article class="work work-with-figure">
           <a class="work-figure" href="assets/tops-figure-1.webp" aria-label="View TOPS Figure 1 at full size">
@@ -83,5 +93,14 @@
     </main>
   </div>
   <footer><div class="container">© 2026 Tinghao Wang</div></footer>
+  <dialog class="figure-viewer" aria-label="Publication figures">
+    <div class="figure-stage">
+      <button class="figure-close" type="button" aria-label="Close figure" autofocus>×</button>
+      <button class="figure-prev" type="button" aria-label="Previous figure">‹</button>
+      <figure><img alt=""><figcaption aria-live="polite"></figcaption></figure>
+      <button class="figure-next" type="button" aria-label="Next figure">›</button>
+    </div>
+  </dialog>
+  <script src="figures.js" defer></script>
 </body>
 </html>
